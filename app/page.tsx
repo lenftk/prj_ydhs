@@ -37,7 +37,7 @@ export default function Home() {
     <div className="min-h-screen bg-gray-50 p-4 md:p-8">
       <div className="max-w-2xl mx-auto bg-white rounded-2xl shadow-lg p-6 md:p-10">
         <h1 className="text-3xl font-extrabold mb-2 text-blue-600 text-center">AI 생기부 마스터</h1>
-        <p className="text-gray-500 text-center mb-8 text-sm">학생부 종합 전형을 위한 고퀄리티 세특 초안 생성기</p>
+        <p className="text-gray-500 text-center mb-8 text-sm">세특 초안 생성기</p>
 
         <div className="space-y-5">
           <div>
@@ -62,7 +62,7 @@ export default function Home() {
             disabled={loading}
             className="w-full bg-blue-600 text-white p-4 rounded-xl font-bold text-lg hover:bg-blue-700 disabled:bg-gray-300 transition shadow-md"
           >
-            {loading ? "AI가 문장을 다듬고 있습니다..." : "고퀄리티 생기부 생성하기"}
+            {loading ? "AI가 문장을 다듬고 있습니다..." : "생기부 생성하기"}
           </button>
         </div>
 
