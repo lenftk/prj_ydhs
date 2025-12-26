@@ -72,13 +72,6 @@ export default function Home() {
               <span className="mr-2"></span> 생성된 생기부 초안
             </h2>
             <p className="whitespace-pre-wrap text-gray-800 leading-relaxed">{result}</p>
-            <div className="mt-6 pt-4 border-t border-blue-200 text-center">
-              <p className="text-xs text-blue-400 mb-2">ADVERTISEMENT</p>
-
-              <div className="w-full h-20 bg-gray-200 flex items-center justify-center text-gray-400 text-xs rounded">
-                광고 승인 후 여기에 코드를 넣으세요
-              </div>
-            </div>
           </div>
         )}
       </div>
